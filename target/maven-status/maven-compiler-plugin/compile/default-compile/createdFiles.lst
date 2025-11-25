@@ -1,0 +1,4 @@
+com\mycompany\pert5_rpl\model\ModelMahasiswa.class
+com\mycompany\pert5_rpl\Pertemuan5SpringBootApplication.class
+com\mycompany\pert5_rpl\repository\MahasiswaRepository.class
+com\mycompany\pert5_rpl\controller\MahasiswaController.class
